@@ -1,7 +1,9 @@
 {
   "title": "音声再生サンプル",
   "story": "audio-playback",
-  "edition": "editions/samples-7995ebb",
-  "publicUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-audio-playback/editions/samples-7995ebb/stories/audio-playback/",
-  "samplesSourceCommit": "7995ebb3076bc4fd56af0029bf374ebe0055f5e2"
+  "edition": "editions/app-4.0.74-008d987",
+  "publicUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-audio-playback/editions/app-4.0.74-008d987/stories/audio-playback/",
+  "samplesSourceCommit": "7995ebb3076bc4fd56af0029bf374ebe0055f5e2",
+  "appVersion": "4.0.74",
+  "workSourceCommit": "008d987c42dffa018e03dd5aa3e2479d2b014c56"
 }
