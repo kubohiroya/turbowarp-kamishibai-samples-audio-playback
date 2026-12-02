@@ -1,0 +1,85 @@
+{
+  "edition": "editions/app-4.0.74-008d987",
+  "files": {
+    "LICENSE": {
+      "size": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    "favicon.png": {
+      "size": 9624,
+      "sha256": "d60f222ed9bb0f52377810b4345e4817c81f90758c167af7084c0c3d3b51782c"
+    },
+    "publication.json": {
+      "size": 419,
+      "sha256": "ba138930e42200246a743e2f64f861e9a06950e98780d3e01bdc85bcf6916045"
+    },
+    "site-shell.css": {
+      "size": 10684,
+      "sha256": "d5d0ec8827a07644df4c1155bdbbad6100363699eaca3cc13fcd7a74a00fb69c"
+    },
+    "stories/audio-playback/LICENSES.md": {
+      "size": 413,
+      "sha256": "eb7ee522669a159c1bd1e9882badb1f8f52f5e4164cfe1e75cab3679d4aaa72a"
+    },
+    "stories/audio-playback/README.md": {
+      "size": 2396,
+      "sha256": "ac06ac885f253c111eba88c658a797cef03f3ba0df5f1dd272a532e102076f4e"
+    },
+    "stories/audio-playback/audio-4.0.sb3": {
+      "size": 1467130,
+      "sha256": "1889072ea96cc26f7484a1cf84ac2fbf804d741fa764329c205a5adf11b9f43f"
+    },
+    "stories/audio-playback/audio-blocks-4.0.sb3": {
+      "size": 1655074,
+      "sha256": "ee230c73d7b2b7163ff03b95a2f279a0373d66f479677bf01de2eaa8d6a1c056"
+    },
+    "stories/audio-playback/card-scenes/01.webp": {
+      "size": 6460,
+      "sha256": "d197ab248adb9daec4128396451caa6de1455c25c674d94542fd2babd7699e83"
+    },
+    "stories/audio-playback/card-scenes/02.webp": {
+      "size": 6230,
+      "sha256": "1291a300c237c5e9aee29daa8ef9c200b4f6c7b6b9b070fb967f5f7c0ad98b14"
+    },
+    "stories/audio-playback/card-scenes/03.webp": {
+      "size": 6892,
+      "sha256": "f1446de2f2cfecd5f04697616b5a7c03fcc836d8ecdddf8acb6a74c3d018d856"
+    },
+    "stories/audio-playback/card-scenes/04.webp": {
+      "size": 6184,
+      "sha256": "10267b160d2609c8520f37f23f793fa00704de4b40c1857dad0c48f132cf3b34"
+    },
+    "stories/audio-playback/card-scenes.gif": {
+      "size": 23462,
+      "sha256": "a192c2eee2c021df12446df7d10c237b8ebcc6450085812fc0713c5caeb5937e"
+    },
+    "stories/audio-playback/dsl4-artifacts.lock.json": {
+      "size": 5514,
+      "sha256": "0e57f52543a88f542f5d768456cc5cf1659990903aacb574efe666533357b993"
+    },
+    "stories/audio-playback/index.html": {
+      "size": 6301,
+      "sha256": "c077c211936e24fcbb541f9919f4b20d207ae08831298acb6e0fdc0e2710d473"
+    },
+    "stories/audio-playback/instructions.svg": {
+      "size": 538,
+      "sha256": "4e4aacc9b7382c6756e0b0fac7d673cc2647fad12944b88d8ce0ec1105e85a75"
+    },
+    "stories/audio-playback/main.k4.yml": {
+      "size": 1245,
+      "sha256": "01f10af76016973062642c9b95ce79e3c7e87fb522bbdb34e2896e5224dfbe0e"
+    },
+    "stories/audio-playback/tone.wav": {
+      "size": 192044,
+      "sha256": "a54b1684ddac5c35e398212a074d5389ba893d5e53edb7257d0fd95ef01412e1"
+    },
+    "stories/audio-playback/web-4.0/index.html": {
+      "size": 8132155,
+      "sha256": "2f3f91ea1f05cd6cf12835b39adbb66c3ac9c3a81471fbeb25b35aa8c9e95d20"
+    },
+    "stories/audio-playback/web-blocks-4.0/index.html": {
+      "size": 9072906,
+      "sha256": "b1d4d0bb0d484c83b8423a96a5d605d38917ad424fd9e1c305d00753c4473d2a"
+    }
+  }
+}
