@@ -10,5 +10,11 @@
     "ref": "legacy/pages-samples-7995ebb",
     "commit": "529ff8e9630f2ca2b0d46e0cbffcd64307e1ad4d",
     "edition": "editions/samples-7995ebb"
+  },
+  {
+    "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-audio-playback.git",
+    "ref": "legacy/pages-app-4.0.74-008d987",
+    "commit": "f52822632c6794fc63de331b57dcb61f95407241",
+    "edition": "editions/app-4.0.74-008d987"
   }
 ]

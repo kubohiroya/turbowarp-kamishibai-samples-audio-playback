@@ -1,4 +1,6 @@
 kamishibai: '4.0'
+titleScreen:
+  title: 音声再生サンプル
 controls:
   keymaps:
     production:
@@ -27,3 +29,6 @@ scenes:
     - wait: 1.5
     - audioControl: {id: tone, operation: stop, fadeOut: 0.4}
     - wait: 0.5
+
+  return-to-title:
+    - broadcastMessageAndWait: kamishibaiReturnToTitle
