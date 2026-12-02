@@ -1,3 +1,4 @@
+import {installReturnToTitle} from './install-return-to-title.ts';
 import {migrateEditableBlockSource} from './migrate-embedded-yaml.ts';
 import {simplifyPublishedDsl4Blocks} from './simplify-published-dsl4-blocks.ts';
 import assert from 'node:assert/strict';
@@ -61,6 +62,8 @@ export async function buildAudioPlayback({
       maxBuffer: 16 * 1024 * 1024,
     });
   try {
+    const playbackBase = path.join(temporary, 'playback-base.sb3');
+    await writeFile(playbackBase, installReturnToTitle(base));
     const yamlName = 'audio-4.0.sb3';
     const blocksName = 'audio-blocks-4.0.sb3';
     run(['validate-dsl4', '--input', path.join(storyRoot, 'main.k4.yml')]);
@@ -68,7 +71,7 @@ export async function buildAudioPlayback({
       'build-dsl4',
       '--embedded-source-documents',
       '--base',
-      appBasePath(release.version),
+      playbackBase,
       '--project-root',
       storyRoot,
       '--source',
