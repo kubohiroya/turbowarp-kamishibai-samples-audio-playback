@@ -1,6 +1,12 @@
 kamishibai: '4.0'
 titleScreen:
   title: 音声再生サンプル
+  scriptLicense: MPL-2.0
+  credits:
+    - title: 操作説明の画像・合成音
+      author: Hiroya Kubo
+      license: MPL-2.0
+      licenseUrl: https://www.mozilla.org/MPL/2.0/
 controls:
   keymaps:
     production:
