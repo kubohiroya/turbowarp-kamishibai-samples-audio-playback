@@ -4,24 +4,24 @@
   "files": [
     {
       "path": "stories/audio-playback/audio-4.0.sb3",
-      "size": 1467578,
-      "sha256": "299f23f25e6349cb18734fc44b9913adb67af2abc490181b70cb9ba28f9be505",
-      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-audio-playback/releases/download/sb3-20261203-8871c5c2/audio-4.0.sb3",
+      "size": 1572520,
+      "sha256": "3bff3c99c3767c5df70cd3af89b0e94eb662fcbf49a6f04a7fa2b6cf3fba4ae4",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-audio-playback/releases/download/sb3-20261211-ad1bf4fe/audio-4.0.sb3",
       "runtime": {
         "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
-        "version": "4.0.74",
-        "commit": "cab5b44368f9b12947e64ec3eaab94c9a21cde49"
+        "version": "4.0.86",
+        "commit": "ae3378e73393cee309b3a1debf1188b993609dac"
       }
     },
     {
       "path": "stories/audio-playback/audio-blocks-4.0.sb3",
-      "size": 1655768,
-      "sha256": "db5746dbece491201eabbd3cb907591400610eba10ba43a72076bcc73b72d6fc",
-      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-audio-playback/releases/download/sb3-20261203-8871c5c2/audio-blocks-4.0.sb3",
+      "size": 1765892,
+      "sha256": "849aeeafd1568fbd9799dfd88387cceb5cb25632201efc9d28d404027a12978e",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-audio-playback/releases/download/sb3-20261211-ad1bf4fe/audio-blocks-4.0.sb3",
       "runtime": {
         "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
-        "version": "4.0.74",
-        "commit": "cab5b44368f9b12947e64ec3eaab94c9a21cde49"
+        "version": "4.0.86",
+        "commit": "ae3378e73393cee309b3a1debf1188b993609dac"
       }
     }
   ]
