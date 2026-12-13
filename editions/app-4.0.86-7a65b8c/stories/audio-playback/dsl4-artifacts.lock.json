@@ -1,0 +1,202 @@
+{
+  "formatVersion": 1,
+  "runtime": {
+    "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
+    "version": "4.0.86",
+    "commit": "ae3378e73393cee309b3a1debf1188b993609dac",
+    "basePath": "app-base/kamishibai-4.0.86.sb3",
+    "baseSourceIdentity": "sha256:3710f6a885743b5df0b3ecf1bca2b695e809f406d28e62591b8ec96fa2bb7322",
+    "baseSize": 1756439,
+    "baseSha256": "318cc7b53ae3134b767fe4d0d6f7f7c0a1435f662aa89fd553a36b7f6b94a8bd"
+  },
+  "builder": {
+    "package": "@kubohiroya/turbowarp-kamishibai-app",
+    "version": "4.0.86",
+    "commit": "ae3378e73393cee309b3a1debf1188b993609dac"
+  },
+  "sources": [
+    {
+      "path": "main.k4.yml",
+      "size": 1550,
+      "sha256": "b26f4524309e3bd3709f4a10a83ba0aa96ed322f1d0a3eb32b77d81489a30708"
+    },
+    {
+      "path": "tone.wav",
+      "size": 192044,
+      "sha256": "a54b1684ddac5c35e398212a074d5389ba893d5e53edb7257d0fd95ef01412e1"
+    },
+    {
+      "path": "instructions.svg",
+      "size": 538,
+      "sha256": "4e4aacc9b7382c6756e0b0fac7d673cc2647fad12944b88d8ce0ec1105e85a75"
+    }
+  ],
+  "outputs": {
+    "yaml": {
+      "path": "audio-4.0.sb3",
+      "size": 1572520,
+      "sha256": "3bff3c99c3767c5df70cd3af89b0e94eb662fcbf49a6f04a7fa2b6cf3fba4ae4"
+    },
+    "blocks": {
+      "path": "audio-blocks-4.0.sb3",
+      "size": 1765892,
+      "sha256": "849aeeafd1568fbd9799dfd88387cceb5cb25632201efc9d28d404027a12978e"
+    }
+  },
+  "web": {
+    "enabled": true,
+    "publicPath": "web-4.0/",
+    "input": {
+      "profile": "dsl4-offline",
+      "path": "audio-4.0.sb3",
+      "size": 1572520,
+      "sha256": "3bff3c99c3767c5df70cd3af89b0e94eb662fcbf49a6f04a7fa2b6cf3fba4ae4"
+    },
+    "output": {
+      "path": "web-4.0/index.html",
+      "contentType": "text/html",
+      "size": 8562966,
+      "sha256": "b9ae0d36d531e37a78cbabd0ac87f70f3d05aa8d7a49f57811b7c2c7d674e296"
+    },
+    "packager": {
+      "package": "@turbowarp/packager",
+      "version": "3.13.0",
+      "options": {
+        "target": "html",
+        "autoplay": true,
+        "app": {
+          "windowTitle": "音声再生サンプル | TurboWarp紙芝居"
+        },
+        "cloudVariables": {
+          "mode": "disabled"
+        },
+        "bakeExtensions": true,
+        "packagedRuntime": false
+      },
+      "projectExtensions": [
+        {
+          "id": "kubohiroyakamishibai4",
+          "source": "input-sb3-data-url",
+          "sha256": "c3d04081c1f4da165d5658662c49e6e896d9051a6cbc13bab50912d788aeec75"
+        }
+      ],
+      "scratchRender": {
+        "repository": "kubohiroya/scratch-render",
+        "commit": "1fa6cc7d23e12aabf8db16e8e3ce400538f44165",
+        "upstreamPullRequest": 21,
+        "readbackContext": "willReadFrequently"
+      }
+    },
+    "scriptMode": "embedded",
+    "assets": "embedded-project",
+    "audioUnlock": {
+      "enabled": true,
+      "events": [
+        "pointerdown",
+        "pointerup",
+        "touchend",
+        "mousedown",
+        "click",
+        "keydown"
+      ],
+      "lifecycleEvents": [
+        "visibilitychange",
+        "pageshow"
+      ],
+      "verification": {
+        "strategy": "state-and-clock",
+        "clockCheckDelayMs": 250,
+        "primesOutput": true
+      }
+    },
+    "allowedOnlineDependencies": [],
+    "runtimeCapabilities": [
+      {
+        "capability": "audio",
+        "purpose": "合成音の再生"
+      }
+    ],
+    "reproducibility": {
+      "runs": 2,
+      "identical": true
+    }
+  },
+  "blocksWeb": {
+    "enabled": true,
+    "publicPath": "web-blocks-4.0/",
+    "input": {
+      "profile": "dsl4-offline",
+      "path": "audio-blocks-4.0.sb3",
+      "size": 1765892,
+      "sha256": "849aeeafd1568fbd9799dfd88387cceb5cb25632201efc9d28d404027a12978e"
+    },
+    "output": {
+      "path": "web-blocks-4.0/index.html",
+      "contentType": "text/html",
+      "size": 9533421,
+      "sha256": "b89a003ab12a7be2a48a61d84729f1c3a79e685460204d13b86a68a45804eae7"
+    },
+    "packager": {
+      "package": "@turbowarp/packager",
+      "version": "3.13.0",
+      "options": {
+        "target": "html",
+        "autoplay": true,
+        "app": {
+          "windowTitle": "音声再生サンプル | TurboWarp紙芝居"
+        },
+        "cloudVariables": {
+          "mode": "disabled"
+        },
+        "bakeExtensions": true,
+        "packagedRuntime": false
+      },
+      "projectExtensions": [
+        {
+          "id": "kubohiroyakamishibai4",
+          "source": "input-sb3-data-url",
+          "sha256": "4f93aa5fc57283c087de21df3adcc432dd142a2bdb87d273c64c5df9bb6000ff"
+        }
+      ],
+      "scratchRender": {
+        "repository": "kubohiroya/scratch-render",
+        "commit": "1fa6cc7d23e12aabf8db16e8e3ce400538f44165",
+        "upstreamPullRequest": 21,
+        "readbackContext": "willReadFrequently"
+      }
+    },
+    "scriptMode": "embedded",
+    "assets": "embedded-project",
+    "audioUnlock": {
+      "enabled": true,
+      "events": [
+        "pointerdown",
+        "pointerup",
+        "touchend",
+        "mousedown",
+        "click",
+        "keydown"
+      ],
+      "lifecycleEvents": [
+        "visibilitychange",
+        "pageshow"
+      ],
+      "verification": {
+        "strategy": "state-and-clock",
+        "clockCheckDelayMs": 250,
+        "primesOutput": true
+      }
+    },
+    "allowedOnlineDependencies": [],
+    "runtimeCapabilities": [
+      {
+        "capability": "audio",
+        "purpose": "合成音の再生"
+      }
+    ],
+    "reproducibility": {
+      "runs": 2,
+      "identical": true
+    }
+  }
+}
